@@ -86,17 +86,13 @@ The dataset contains sales transaction records, including:
 * Develop customer retention strategies for high-value customers.
 * Monitor product profitability regularly to improve margins.
 
-## Dashboard Preview
-
-(Add your dashboard screenshot here)
-
 ## Project Outcome
 
 This dashboard provides a centralized view of sales performance and enables stakeholders to quickly identify opportunities, monitor KPIs, and make informed business decisions through interactive visualizations.
 
 ## Author
 
-Bhumika Maurya
+Rayan Singh
 
 Aspiring Data Analyst
 
